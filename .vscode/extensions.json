@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "Vue.volar",
+    "sdras.vue-vscode-snippets",
+    "bradlc.vscode-tailwindcss",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "ms-vscode.vscode-typescript-next",
+    "formulahendry.auto-rename-tag",
+    "christian-kohler.path-intellisense",
+    "eamodio.gitlens",
+    "ms-vscode.vscode-json"
+  ]
+}
